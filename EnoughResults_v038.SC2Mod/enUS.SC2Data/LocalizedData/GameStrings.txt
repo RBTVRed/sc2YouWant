@@ -849,6 +849,7 @@ Effect/Name/ZergBuildingSpawnBroodling2Delay=Zerg Building Spawn Broodling 2 (De
 Effect/Name/ZergBuildingSpawnBroodling4=Zerg Building Spawn Broodling 4
 Error/CantTargetWarpingInStructures=Can't target structures that are warping in.
 Error/CantTargetWarpingInUnits=Can't target units that are warping in.
+Error/CantWhileChannelingPlasmaStream=Can't do that while casting Plasma Stream
 Error/HellionTransport=Must target deactivated <d stringref="Unit,WidowMine,Name"/>
 Error/IsPylon=Must target Pylon
 Error/NotPylon=Can't target a <d stringref="Unit,Pylon,Name"/>

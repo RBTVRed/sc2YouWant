@@ -254,6 +254,7 @@
         <DataRecord Entry="Actor,PhoenixPlasmaStream@SoundStart"/>
         <DataRecord Entry="Button,PhoenixPlasmaStream"/>
         <DataRecord Entry="Effect,PhoenixPlasmaStream@CH"/>
+        <DataRecord Entry="Validator,PhoenixPlasmaStream@SourceNotChanneling"/>
     </CDataCollectionAbil>
     <CDataCollectionAbil id="SpawnLarvaSolo">
         <EditorCategories value="DataGroup:Ability,Race:Zerg,ObjectType:Spell"/>

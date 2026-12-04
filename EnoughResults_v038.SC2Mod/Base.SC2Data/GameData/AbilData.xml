@@ -488,6 +488,7 @@
             <Cooldown TimeUse="10"/>
         </Cost>
         <BehaviorArray value="PhoenixIonOverload"/>
+        <ValidatorArray value="PhoenixPlasmaStream@SourceNotChanneling"/>
     </CAbilBehavior>
     <CAbilEffectTarget id="PlacePointDefenseDrone">
         <Cost index="0">

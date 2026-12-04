@@ -1131,7 +1131,6 @@ Validator/Name/ThermalLanceRange=Thermal Lance Range
 Validator/Name/ThermalLanceRangeExtended=Thermal Lance Range Extended
 Validator/Name/TransientAssaultMode@PlacementCheck=Placement Check
 Validator/Name/WeaponKD8Charge@NotOnCooldown=Not On Cooldown
-Validator/Name/healCasterMinEnergy2=Medic - Mininum Energy Required to Heal
 Weapon/EditorPrefix/Adept2=Adept -
 Weapon/EditorPrefix/BroodlingShot=Hatchery -
 Weapon/EditorPrefix/CommandTurret=Terran -

@@ -12,6 +12,7 @@
         <WhichUnit Value="Source"/>
         <AbilLink value="PhoenixPlasmaStream"/>
         <Find value="0"/>
+        <ResultFailed value="CantQueueThatOrder,Error/CantWhileChannelingPlasmaStream"/>
     </CValidatorUnitOrderQueue>
     <CValidatorUnitOrderQueue id="TargetIsAttacking">
         <WhichUnit Value="Target"/>
@@ -527,10 +528,4 @@
     <CValidatorUnitFilters id="empUTargetFilters">
         <Filters value="-;Stasis,Dead,Hidden,Invulnerable"/>
     </CValidatorUnitFilters>
-    <CValidatorUnitCompareVital id="healCasterMinEnergy2">
-        <WhichUnit Value="Caster"/>
-        <Compare value="GE"/>
-        <Value value="5"/>
-        <Vital value="Energy"/>
-    </CValidatorUnitCompareVital>
 </Catalog>
